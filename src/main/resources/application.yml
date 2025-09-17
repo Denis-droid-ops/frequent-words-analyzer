@@ -1,0 +1,9 @@
+frequent-word-app:
+  file:
+    folder-path: C:/
+  word-filter:
+    ref-length: 11
+  max-word-count: 10
+logging:
+  level:
+    root: off
